@@ -11,7 +11,7 @@
 
 import litellm
 
-MODEL = "fireworks_ai/accounts/fireworks/models/deepseek-v4p1-flash"
+MODEL = "accounts/fireworks/models/deepseek-v4p1-flash-1214"
 
 response = litellm.completion(
     model=MODEL,

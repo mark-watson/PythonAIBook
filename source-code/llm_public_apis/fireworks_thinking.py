@@ -13,7 +13,7 @@
 
 import litellm
 
-MODEL = "fireworks_ai/accounts/fireworks/models/deepseek-v4p1-flash"
+MODEL = "accounts/fireworks/models/deepseek-v4p1-flash-1214"
 
 prompt = """
 A farmer has a fox, a chicken, and a bag of grain. He needs to cross
